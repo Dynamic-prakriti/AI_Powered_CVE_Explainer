@@ -1,23 +1,22 @@
-AI-Powered CVE Explainer & Personal Vulnerability Knowledge Base
+** AI-Powered CVE Explainer & Personal Vulnerability Knowledge Base **
 
 An AI-assisted cybersecurity tool that allows users to input a CVE ID and receive a simple, human-readable explanation of the vulnerability, including TTPs, impact, remediation, while automatically building a personal knowledge base of previously analyzed CVEs.
 
-Features
+** Features **
 
-Live CVE Fetching from NVD (authoritative source)
-AI-generated explanations in simple terms
-Personal knowledge base using SQLite
-Smart caching with TTL (avoids repeated AI calls)
-Automatic refresh when CVE data becomes stale
+#Live CVE Fetching from NVD (authoritative source)
+#AI-generated explanations in simple terms
+#Personal knowledge base using SQLite
+#Smart caching with TTL (avoids repeated AI calls)
+#Automatic refresh when CVE data becomes stale
 
 
-Prerequisites
+** Prerequisites **
 
-Python 3.10+
-OpenAI API key
-Internet access (for first-time CVE fetch)
+#Python 3.10+
+#OpenAI API key
 
-Installation & Setup
+** Installation & Setup **
 
 1️ Clone the repository
 git clone https://github.com/yourusername/cve-ai-explainer.git
@@ -25,7 +24,6 @@ cd cve-ai-explainer
 
 2️ Create and activate virtual environment
 python -m venv venv
-
 
 Windows
 venv\Scripts\activate
